@@ -52,7 +52,7 @@ const QR_TYPES: { id: QrContentType; label: string; icon: React.ComponentType<{ 
 export function QrCodeTool() {
   const [qrType, setQrType] = React.useState<QrContentType>("url");
   const [fields, setFields] = React.useState<QrPayloadFields>({
-    url: "https://shashdoc.com",
+    url: "https://igec-shash.in",
     text: "Welcome to ShashDoc PDF Workspace!",
     emailTo: "hello@example.com",
     emailSubject: "Document Inquiry",
@@ -70,7 +70,7 @@ export function QrCodeTool() {
     vcardTitle: "Product Lead",
     vcardPhone: "+1 555 0199",
     vcardEmail: "alex@example.com",
-    vcardUrl: "https://shashdoc.com",
+    vcardUrl: "https://igec-shash.in",
     smsPhone: "+1 555 0199",
     smsBody: "Hello!",
     lat: "37.7749",
@@ -89,7 +89,7 @@ export function QrCodeTool() {
   });
 
   const [batchLines, setBatchLines] = React.useState(
-    "https://shashdoc.com/pdf-editor\nhttps://shashdoc.com/compress-pdf\nhttps://shashdoc.com/ocr"
+    "https://igec-shash.in/pdf-editor\nhttps://igec-shash.in/pdf-maker\nhttps://igec-shash.in/compress-pdf"
   );
   const [batching, setBatching] = React.useState(false);
 

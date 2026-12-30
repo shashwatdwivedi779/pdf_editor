@@ -97,4 +97,6 @@ export function parsePageRanges(input: string, maxPage: number): number[] {
 
 export const MAX_FILE_SIZE_BYTES = 100 * 1024 * 1024; // 100 MB client-side limit
 export const SITE_NAME = "ShashDoc";
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://shashdoc.com";
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://igec-shash.in"
+).replace(/\/+$/, "");

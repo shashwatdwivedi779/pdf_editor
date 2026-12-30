@@ -57,7 +57,7 @@ export function buildQrPayload(type: QrContentType, f: QrPayloadFields): string 
   switch (type) {
     case "url": {
       const v = f.url.trim();
-      if (!v) return "https://shashdoc.com";
+      if (!v) return "https://igec-shash.in";
       return /^https?:\/\//i.test(v) ? v : `https://${v}`;
     }
     case "text":
