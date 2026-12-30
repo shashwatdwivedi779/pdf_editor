@@ -90,6 +90,9 @@ export const metadata: Metadata = {
     },
   },
   category: "productivity",
+  other: {
+    "google-adsense-account": "ca-pub-8669544189706416",
+  },
 };
 
 export default function RootLayout({
@@ -99,6 +102,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8669544189706416"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased selection:bg-primary/20 selection:text-foreground">
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           <React.Suspense fallback={null}>
