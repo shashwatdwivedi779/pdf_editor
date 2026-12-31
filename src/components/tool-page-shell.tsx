@@ -47,13 +47,13 @@ export function ToolPageShell({
         },
         description: tool.seoDescription,
         featureList: tool.features,
-        image: `${SITE_URL}/ShashDoc_logo.webp`,
+        image: `${SITE_URL}/og-image.png`,
         url: canonicalUrl,
         publisher: {
           "@type": "Organization",
           name: SITE_NAME,
           url: SITE_URL,
-          logo: `${SITE_URL}/ShashDoc_logo.webp`,
+          logo: `${SITE_URL}/icon-512.png`,
         },
       },
       {

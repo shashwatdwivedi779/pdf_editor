@@ -2,7 +2,7 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 interface BrandLogoProps {
-  /** "mark" zooms cleanly into the S-ribbon emblem for compact icon slots; "full" shows the complete logo */
+  /** "mark" uses the crisp pre-cropped PNG emblem; "full" shows the complete logo */
   variant?: "mark" | "full";
   className?: string;
 }
@@ -17,14 +17,11 @@ export function BrandLogo({ variant = "mark", className }: BrandLogoProps) {
       )}
     >
       <img
-        src="/ShashDoc_logo.webp"
+        src={variant === "mark" ? "/icon-192.png" : "/ShashDoc_logo.webp"}
         alt="ShashDoc logo"
         loading="eager"
         decoding="async"
-        className={cn(
-          "h-full w-full object-cover select-none",
-          variant === "mark" ? "object-[50%_18%] scale-[1.32]" : "object-center"
-        )}
+        className="h-full w-full object-cover object-center select-none"
       />
     </div>
   );

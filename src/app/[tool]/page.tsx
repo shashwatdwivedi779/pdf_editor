@@ -37,9 +37,9 @@ export async function generateMetadata({
       description: tool.seoDescription,
       images: [
         {
-          url: "/ShashDoc_logo.webp",
-          width: 1024,
-          height: 1024,
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
           alt: `${tool.name} — ${SITE_NAME}`,
         },
       ],
@@ -48,7 +48,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: tool.seoTitle,
       description: tool.seoDescription,
-      images: ["/ShashDoc_logo.webp"],
+      images: ["/og-image.png"],
     },
   };
 }

@@ -54,9 +54,16 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   icons: {
-    icon: [{ url: "/ShashDoc_logo.webp", type: "image/webp" }],
-    shortcut: [{ url: "/ShashDoc_logo.webp", type: "image/webp" }],
-    apple: [{ url: "/ShashDoc_logo.webp", type: "image/webp" }],
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+    ],
+    shortcut: [{ url: "/favicon.ico" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
     type: "website",
@@ -68,9 +75,9 @@ export const metadata: Metadata = {
     url: SITE_URL,
     images: [
       {
-        url: "/ShashDoc_logo.webp",
-        width: 1024,
-        height: 1024,
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
         alt: `${SITE_NAME} — PDF, Image & QR Toolkit`,
       },
     ],
@@ -80,7 +87,7 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} — Free PDF Editor, Converter, Exact KB Compressor & OCR`,
     description:
       "All-in-one browser-powered PDF & document workspace. Fast, private, zero watermarks.",
-    images: ["/ShashDoc_logo.webp"],
+    images: ["/og-image.png"],
   },
   robots: {
     index: true,

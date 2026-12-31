@@ -23,7 +23,7 @@ export default function HomePage() {
         "@type": "Organization",
         name: SITE_NAME,
         url: SITE_URL,
-        logo: `${SITE_URL}/ShashDoc_logo.webp`,
+        logo: `${SITE_URL}/icon-512.png`,
       },
       {
         "@type": "ItemList",
